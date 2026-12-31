@@ -1,0 +1,31 @@
+{
+  "course_id": "",
+  "title": "",
+  "goal": "",
+  "units": [
+    {
+      "title": "",
+      "text": "",
+      "source": "",
+      "quiz": {
+        "prompt": "",
+        "options": ["", ""],
+        "answer": "",
+        "why": ""
+      }
+    }
+  ],
+  "explain": [
+    {
+      "prompt": "",
+      "points": [""],
+      "source": ""
+    }
+  ],
+  "gaps": [
+    {
+      "text": "",
+      "source": ""
+    }
+  ]
+}
